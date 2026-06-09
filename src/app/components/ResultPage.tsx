@@ -98,7 +98,7 @@ export function ResultPage({
           <h1 className="text-2xl drop-shadow-sm sm:text-3xl md:text-4xl">
             {stripReady ? 'Your strip is ready!' : 'Printing your strip…'}
           </h1>
-          <p className="mt-2 text-base text-muted-foreground sm:text-lg md:text-xl">
+          <p className="mt-2 text-base text-secondary sm:text-lg md:text-xl">
             {stripReady
               ? 'Save it, share it, or snap a whole new strip.'
               : 'Hold on — your photos are rolling out of the booth.'}
@@ -108,14 +108,14 @@ export function ResultPage({
         <div className="flex w-full flex-col items-stretch justify-center gap-6 md:flex-row md:items-start md:gap-8 lg:gap-10">
           <div className="flex flex-1 justify-center md:justify-end">
             <div className="relative w-full max-w-md px-1">
-              <div className="rounded-2xl border-4 border-primary/45 bg-gradient-to-b from-secondary/55 via-primary/25 to-secondary/55 p-4 shadow-[0_24px_48px_rgba(62,90,72,0.18)] sm:rounded-3xl sm:p-5">
+              <div className="rounded-2xl border-4 border-primary/45 bg-gradient-to-b from-secondary/55 via-primary/25 to-secondary/55 p-4 shadow-[0_24px_48px_rgba(91,64,46,0.18)] sm:rounded-3xl sm:p-5">
                 <p className="text-center text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground sm:tracking-[0.25em]">
                   {stripReady ? 'Output tray' : 'Printing'}
                 </p>
 
                 <ScaledStripViewport width={stripWidth} height={totalHeight}>
                 <div
-                  className="relative overflow-hidden rounded-md bg-foreground/15 shadow-[inset_0_6px_16px_rgba(61,53,80,0.35)]"
+                  className="relative overflow-hidden rounded-md bg-foreground/15 shadow-[inset_0_6px_16px_rgba(91,64,46,0.35)]"
                   style={{ width: stripWidth, height: totalHeight }}
                 >
               {printAnimMs === null ? (
@@ -188,7 +188,7 @@ export function ResultPage({
                 ) : stripUploading ? (
                   <div className="flex w-full max-w-xs flex-col items-center justify-center rounded-3xl border-2 border-border/80 bg-card/90 px-5 py-10 shadow-sm backdrop-blur-sm">
                     <p className="text-center text-sm text-muted-foreground">
-                      Preparing QR code for your phone…
+                      Preparing QR code for your phone, mabagal ang net hihihihi…
                     </p>
                   </div>
                 ) : stripUploadError ? (
@@ -228,7 +228,7 @@ export function ResultPage({
             type="button"
             onClick={onNewStrip}
             disabled={!stripReady}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-border bg-card px-5 py-2.5 text-xl text-foreground shadow-sm transition hover:border-primary disabled:cursor-not-allowed disabled:opacity-45 sm:min-w-[200px] sm:flex-1 sm:px-6 sm:py-3 sm:text-2xl md:flex-none md:min-w-[240px]"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-secondary bg-secondary px-5 py-2.5 text-lg text-secondary-foreground shadow-sm backdrop-blur-sm transition hover:bg-secondary/40 disabled:cursor-not-allowed disabled:opacity-45 sm:min-w-[240px] sm:flex-1 sm:px-6 sm:py-3 sm:text-xl md:flex-none md:min-w-[280px]"
           >
             Another strip
           </button>

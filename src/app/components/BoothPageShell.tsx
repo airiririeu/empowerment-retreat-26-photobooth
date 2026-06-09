@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { cn } from './ui/utils';
-import blueboothBg from './images/bluebooth-bg.png';
+import siteBg from '../../../retreat-photobooth/er-bg.png';
 
 interface BoothPageShellProps {
   children: ReactNode;
@@ -12,7 +12,7 @@ export function BoothPageShell({ children, className }: BoothPageShellProps) {
     <div
       className={cn('relative min-h-dvh w-full overflow-x-hidden text-foreground', className)}
       style={{
-        backgroundImage: `url(${blueboothBg})`,
+        backgroundImage: `url(${siteBg})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',

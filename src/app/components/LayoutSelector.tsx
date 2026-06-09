@@ -1,7 +1,7 @@
 import type { LayoutType } from '../types';
-import strip2Thumb from '../../../cozy-photobooth/strip-2.png';
-import strip4Thumb from '../../../cozy-photobooth/strip-3.png';
-import strip6Thumb from '../../../cozy-photobooth/strip-6.png';
+import strip2Thumb from '../../../retreat-photobooth/strip-2.png';
+import strip4Thumb from '../../../retreat-photobooth/strip-4.png';
+import strip6Thumb from '../../../retreat-photobooth/strip-6.png';
 
 interface LayoutSelectorProps {
   selected: LayoutType;
@@ -36,8 +36,16 @@ export function LayoutSelector({ selected, onChange }: LayoutSelectorProps) {
               draggable={false}
             />
           </div>
-          <div className="text-lg text-foreground">{layout.name}</div>
-          <div className="mt-1 text-base text-muted-foreground">{layout.desc}</div>
+          <div className={`text-lg ${selected === layout.type ? 'text-[#fdf1de]' : 'text-foreground'}`}>
+            {layout.name}
+          </div>
+          <div
+            className={`mt-1 text-base ${
+              selected === layout.type ? 'text-white' : 'text-muted-foreground'
+            }`}
+          >
+            {layout.desc}
+          </div>
         </button>
       ))}
     </div>

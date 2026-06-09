@@ -1,1 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+/*
+ * Primary typeface is Agrandir (a licensed font installed on the host machine).
+ * When Agrandir is unavailable we fall back to Century Gothic, then to other
+ * geometric sans-serifs. The full stack lives in --font-display (theme.css).
+ */

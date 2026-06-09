@@ -4,8 +4,8 @@ import type { LayoutType, Photo } from '../types';
 import { captureFrameFromVideo } from '../lib/captureFrame';
 import { getStripLayout, maxPhotosForLayout } from '../types';
 import { BoothPageShell } from './BoothPageShell';
-import snapButtonImg from '../../../cozy-photobooth/snap-button.png';
-import snapButtonHoverImg from '../../../cozy-photobooth/snap-button-hover.png';
+import snapButtonImg from '../../../retreat-photobooth/snap-button.png';
+import snapButtonHoverImg from '../../../retreat-photobooth/snap-button-hover.png';
 import { playShutterSound } from '../lib/sfx';
 import { Tooltip, TooltipContent, TooltipTrigger } from './ui/tooltip';
 
@@ -327,7 +327,7 @@ export function CapturePage({
                           onClick={() => setRetakeSlotIndex((s) => (s === i ? null : i))}
                           className={`${baseShell} ${
                             selected
-                              ? 'border-primary shadow-[0_0_0_2px_rgba(126,201,154,0.5)]'
+                              ? 'border-primary shadow-[0_0_0_2px_rgba(91,64,46,0.5)]'
                               : 'border-border/80 hover:border-primary'
                           } enabled:hover:brightness-[1.03] disabled:cursor-not-allowed disabled:opacity-60`}
                           style={{ aspectRatio: slotAspect }}

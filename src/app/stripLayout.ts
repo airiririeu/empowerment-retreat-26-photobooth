@@ -1,7 +1,7 @@
-import strip2Src from '../../cozy-photobooth/strip-2.png';
-/** Four-photo vertical template (file is named strip-3.png in assets). */
-import strip4TemplateSrc from '../../cozy-photobooth/strip-3.png';
-import strip6Src from '../../cozy-photobooth/strip-6.png';
+import strip2Src from '../../retreat-photobooth/strip-2.png';
+/** Four-photo vertical template. */
+import strip4TemplateSrc from '../../retreat-photobooth/strip-4.png';
+import strip6Src from '../../retreat-photobooth/strip-6.png';
 
 export type LayoutType = 'strip2' | 'strip4' | 'strip6';
 
@@ -29,8 +29,8 @@ const LAYOUTS: Record<
     ],
   },
   strip4: {
-    nativeW: 1414,
-    nativeH: 4000,
+    nativeW: 707,
+    nativeH: 2000,
     templateSrc: strip4TemplateSrc,
     slotRects: [
       { top: 0.02, left: 0.1, width: 0.8, height: 0.168 },
@@ -40,8 +40,8 @@ const LAYOUTS: Record<
     ],
   },
   strip6: {
-    nativeW: 1333,
-    nativeH: 1999,
+    nativeW: 672,
+    nativeH: 1008,
     templateSrc: strip6Src,
     slotRects: (() => {
       const rows = 3;

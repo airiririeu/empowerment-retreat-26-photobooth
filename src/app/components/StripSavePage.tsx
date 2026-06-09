@@ -65,7 +65,7 @@ export function StripSavePage() {
       className="min-h-screen w-full bg-background text-foreground"
       style={{
         backgroundImage:
-          'linear-gradient(165deg, color-mix(in srgb, var(--background) 92%, #1a2e24) 0%, color-mix(in srgb, var(--background) 88%, #2a2438) 100%)',
+          'linear-gradient(165deg, color-mix(in srgb, var(--background) 92%, #5b402e) 0%, color-mix(in srgb, var(--background) 88%, #3a2a1d) 100%)',
       }}
     >
       <div className="mx-auto flex min-h-dvh max-w-lg flex-col items-center gap-5 px-4 py-8 pb-[max(2rem,env(safe-area-inset-bottom))] pt-[max(1.5rem,env(safe-area-inset-top))] sm:gap-6 sm:py-10">
@@ -94,7 +94,7 @@ export function StripSavePage() {
               <img
                 src={imageUrl}
                 alt="Your photo strip"
-                className="mx-auto max-h-[70vh] w-auto max-w-full rounded-xl shadow-[0_12px_40px_rgba(62,90,72,0.25)]"
+                className="mx-auto max-h-[70vh] w-auto max-w-full rounded-xl shadow-[0_12px_40px_rgba(91,64,46,0.25)]"
               />
             </picture>
             <p className="max-w-sm text-center text-sm text-muted-foreground">
