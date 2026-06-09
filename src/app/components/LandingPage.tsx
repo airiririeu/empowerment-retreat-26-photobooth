@@ -1,6 +1,5 @@
 import { BoothPageShell } from './BoothPageShell';
 import erLogo from '../../../retreat-photobooth/er-logo.png';
-import cat1 from './images/cat1.png';
 
 interface LandingPageProps {
   onSnapNow: () => void;
