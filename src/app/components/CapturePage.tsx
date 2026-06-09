@@ -126,7 +126,7 @@ export function CapturePage({
     if (!video || isCapturing || (photoCount >= maxPhotos && retakeSlotIndex === null)) return;
 
     const finish = () => {
-      const dataUrl = captureFrameFromVideo(video, captureSlotWidth, captureSlotHeight, { mirror: true });
+      const dataUrl = captureFrameFromVideo(video, captureSlotWidth, captureSlotHeight, { mirror: false });
       clearCountdownTimer();
       setCountdown(null);
 
